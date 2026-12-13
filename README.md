@@ -1,13 +1,13 @@
-### Quality engineering architect. I test AI systems and the software built by them.
+### Quality engineering architect who tests AI systems
 
-I design the gates that decide whether a change, a model output or an AI feature is safe to release.
+I design the gates that decide whether software, and AI features, are safe to release.
+
+**Start here: [portfolio](https://github.com/jishusharma/mts-overview)** (case study per product, result first).
 
 | Project | What it shows | Open? |
 |---|---|---|
-| **[MTS](https://github.com/jishusharma/mts-overview)** | Quality system for a fleet of AI coding agents: merge queue, green-only deploy, agent behaviour evals. About 20,500 commits in 10 weeks. | Case study public, code private |
-| **[failure-triage-evals](https://github.com/jishusharma/failure-triage-evals)** | Evaluation harness and release gate for an LLM that sorts test failures: golden set, code checks, judge, CI gate. | Yes |
-| **[HealGrid](https://github.com/jishusharma/HealGrid)** | Parallel Selenium framework with self-healing locators and AI failure triage. | Yes |
+| **MTS** | Quality system for a fleet of AI coding agents: merge queue, green-only deploy, agent behaviour evals. Result first: 0 of 51 trading rules pass. | Case studies public, code private |
+| **[failure-triage-evals](https://github.com/jishusharma/failure-triage-evals)** | Eval harness and release gate for an LLM that sorts test failures | Yes |
+| **[HealGrid](https://github.com/jishusharma/HealGrid)** | Parallel Selenium framework with self-healing locators, written by hand | Yes |
 
-**About the activity graph:** most of those commits are made by AI agents working in the private MTS repository, under my direction and behind my gates. The case study explains how.
-
-**How I work:** pass rules set before the test, negative results reported first, checks that a machine enforces.
+Most commits in the activity graph are made by AI agents in the private MTS repository, under my direction and behind my gates.
