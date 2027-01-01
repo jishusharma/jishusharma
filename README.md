@@ -1,13 +1,15 @@
-### Quality engineering architect who tests AI systems
+### Hi, I'm Jishu.
 
-I design the gates that decide whether software, and AI features, are safe to release.
+I spent over 15 years in software quality, in Bangalore, Russia and Sweden. The job was always the same: find out where it breaks before the user does.
 
-**Start here: [portfolio](https://github.com/jishusharma/mts-overview)** (case study per product, result first).
+Now I build my own products. AI agents write most of the code. I decide what gets built, write down what "good" means, and test whether the result can be trusted.
 
-| Project | What it shows | Open? |
-|---|---|---|
-| **MTS** | Quality system for a fleet of AI coding agents: merge queue, green-only deploy, agent behaviour evals. Result first: 0 of 51 trading rules pass. | Case studies public, code private |
-| **[failure-triage-evals](https://github.com/jishusharma/failure-triage-evals)** | Eval harness and release gate for an LLM that sorts test failures | Yes |
-| **[HealGrid](https://github.com/jishusharma/HealGrid)** | Parallel Selenium framework with self-healing locators, written by hand | Yes |
+| Look at this | The question it answers |
+|---|---|
+| **[Portfolio](https://github.com/jishusharma/mts-overview)** | How do you let many AI agents change one product without breaking it? |
+| **[failure-triage-evals](https://github.com/jishusharma/failure-triage-evals)** | When an AI gives an answer, how do you know it is right? |
+| **[HealGrid](https://github.com/jishusharma/HealGrid)** | How do you run a large test suite fast and still believe the result? (written by hand) |
 
-Most commits in the activity graph are made by AI agents in the private MTS repository, under my direction and behind my gates.
+One result I am happy to show: my trading research system has tested 51 ideas, and none has passed. I built it to tell me the truth, and it does. It runs on a test network only, with no real money.
+
+Most commits in my activity graph are made by AI agents in a private repository, under my direction and behind my checks.
