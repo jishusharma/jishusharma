@@ -1,5 +1,7 @@
 ### Hi, I'm Jishu.
 
+My work and my life on one page: **[jishusharma.github.io](https://jishusharma.github.io)**
+
 I spent over 15 years in software quality, in Bangalore and St Petersburg, and on site with clients in Stockholm and Tallinn. The job was always the same: find out where it breaks before the user does.
 
 Now I build my own products. AI agents write most of the code. I decide what gets built, write down what "good" means, and test whether the result can be trusted.
